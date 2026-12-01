@@ -1,0 +1,14 @@
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+
+.env
+
+.ipynb_checkpoints/
+
+notes.md
+PROJECT EXPLANATION.docx
+project_architecture.md
+diagrams/
