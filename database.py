@@ -29,3 +29,49 @@ def get_production_records():
 
     finally:
         connection.close()
+
+# Save Predictions
+def save_prediction(prediction_type, input_data, predicted_value):
+
+    connection = get_connection()
+    cursor = connection.cursor()
+
+    query = """
+    INSERT INTO prediction_history (
+        prediction_type,
+        sample_size,
+        machine_id,
+        shift,
+        supplier_name,
+        product_category,
+        product_id,
+        spec_dimension_mm,
+        tolerance_mm,
+        process_temp_c,
+        predicted_value
+    )
+    VALUES (%s, %s, %s, %s, %s, %s,
+            %s, %s, %s, %s, %s)
+    """
+
+    values = (
+        prediction_type,
+        input_data["sample_size"],
+        input_data["machine_id"],
+        input_data["shift"],
+        input_data["supplier_name"],
+        input_data["product_category"],
+        input_data["product_id"],
+        input_data["spec_dimension_mm"],
+        input_data["tolerance_mm"],
+        input_data["process_temp_c"],
+        str(predicted_value)
+    )
+
+    try:
+        cursor.execute(query, values)
+        connection.commit()
+
+    finally:
+        cursor.close()
+        connection.close()
