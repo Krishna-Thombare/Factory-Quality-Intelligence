@@ -15,3 +15,17 @@ def get_connection():
     )
 
     return connection
+
+# Get prediction records
+def get_production_records():
+    connection = get_connection()
+
+    try:
+        query = "SELECT * FROM production_records"
+
+        df = pd.read_sql(query, connection)
+
+        return df
+
+    finally:
+        connection.close()
