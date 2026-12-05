@@ -75,3 +75,23 @@ def save_prediction(prediction_type, input_data, predicted_value):
     finally:
         cursor.close()
         connection.close()
+
+
+# Get Prediction History
+def get_prediction_history():
+
+    connection = get_connection()
+
+    try:
+        query = """
+        SELECT *
+        FROM prediction_history
+        ORDER BY created_at DESC
+        """
+
+        df = pd.read_sql(query, connection)
+
+        return df
+
+    finally:
+        connection.close()
