@@ -37,25 +37,42 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 
 ---
 
-## **⚙️ Installation & Setup**
+## ⚙️ Installation & Setup
 
-1. Clone the repository
->> git clone https://github.com/Krishna-Thombare/Factory-Quality-Intelligence.git
->> cd Factory-Quality-Intelligence
+### 1. Clone the Repository
 
-2. Create and activate a virtual environment
->> python -m venv .venv
->> .venv\Scripts\activate
+```bash
+git clone https://github.com/Krishna-Thombare/Factory-Quality-Intelligence.git
+cd Factory-Quality-Intelligence
+```
 
-3. Install dependencies
->> pip install -r requirements.txt
+### 2. Create and Activate Virtual Environment
 
-4. Configure MySQL
-- Update the database connection settings in database.py and import the production dataset using:
->> python import_data.py
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
 
-5. Run the application
->> streamlit run app.py
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure MySQL Database
+
+- Update the MySQL database connection settings in `database.py`.
+- Import the production dataset into the database:
+
+```bash
+python import_data.py
+```
+
+### 5. Run the Application
+
+```bash
+streamlit run app.py
+```
 
 ---
 
