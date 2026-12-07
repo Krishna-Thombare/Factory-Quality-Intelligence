@@ -12,6 +12,8 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 4. Historical Data Storage: Stores and retrieves production records and prediction history using MySQL.
 5. Interactive Dashboard: Provides a user-friendly interface through Streamlit.
 
+---
+
 ## **🤖 Machine Learning Models**
 
 | Model | Purpose |
@@ -19,6 +21,8 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 | Linear Regression | Predicts inspection duration |
 | Logistic Regression | Predicts production quality (Pass/Fail) |
 | K-Nearest Neighbors (KNN) | Identifies similar historical production batches |
+
+---
 
 ## **🛠️ Tech Stack**
 
@@ -30,6 +34,8 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 - Frontend: Streamlit
 - Model Serialization: Joblib
 - Development Environment: VS Code, Jupyter Notebook
+
+---
 
 ## **⚙️ Installation & Setup**
 
