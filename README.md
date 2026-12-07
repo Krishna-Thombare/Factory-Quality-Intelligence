@@ -4,7 +4,7 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 
 ---
 
-## **Features**
+## **✨ Features**
 
 1. Inspection Time Estimation: Predicts the expected inspection duration using **Linear Regression**.
 2. Production Quality Prediction: Predicts whether a production batch is likely to Pass or Fail using **Logistic Regression**.
@@ -12,15 +12,15 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 4. Historical Data Storage: Stores and retrieves production records and prediction history using MySQL.
 5. Interactive Dashboard: Provides a user-friendly interface through Streamlit.
 
-## **Machine Learning Models**
+## **🤖 Machine Learning Models**
 
 | Model | Purpose |
-|:---:|---|---|
+|:---:|---|
 | Linear Regression | Predicts inspection duration |
 | Logistic Regression | Predicts production quality (Pass/Fail) |
 | K-Nearest Neighbors (KNN) | Identifies similar historical production batches |
 
-## **Tech Stack**
+## **🛠️ Tech Stack**
 
 - Programming Language: Python
 - Machine Learning: Scikit-learn
@@ -31,7 +31,7 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 - Model Serialization: Joblib
 - Development Environment: VS Code, Jupyter Notebook
 
-## **Installation & Setup**
+## **⚙️ Installation & Setup**
 
 1. Clone the repository
 >> git clone https://github.com/Krishna-Thombare/Factory-Quality-Intelligence.git
