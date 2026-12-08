@@ -26,14 +26,14 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 
 ## **🛠️ Tech Stack**
 
-- Programming Language: Python
-- Machine Learning: Scikit-learn
-- Data Analysis: Pandas, NumPy
-- Visualization: Matplotlib
-- Database: MySQL
-- Frontend: Streamlit
-- Model Serialization: Joblib
-- Development Environment: VS Code, Jupyter Notebook
+- **Programming Language:** Python
+- **Machine Learning:** Scikit-learn
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib
+- **Database:** MySQL
+- **Frontend:** Streamlit
+- **Model Serialization:** Joblib
+- **Development Environment:** VS Code, Jupyter Notebook
 
 ---
 
