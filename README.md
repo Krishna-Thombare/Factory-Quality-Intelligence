@@ -76,5 +76,5 @@ streamlit run app.py
 
 ---
 
-**Developed by: Krishna Thombare**
+### 👤 **Developed by: Krishna Thombare**
 
