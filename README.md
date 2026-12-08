@@ -6,11 +6,11 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 
 ## **✨ Features**
 
-1. Inspection Time Estimation: Predicts the expected inspection duration using **Linear Regression**.
-2. Production Quality Prediction: Predicts whether a production batch is likely to Pass or Fail using **Logistic Regression**.
-3. Similar Batch Identification: Finds historically similar production batches using **K-Nearest Neighbors (KNN)**.
-4. Historical Data Storage: Stores and retrieves production records and prediction history using MySQL.
-5. Interactive Dashboard: Provides a user-friendly interface through Streamlit.
+1. **Inspection Time Estimation:** Predicts the expected inspection duration using **Linear Regression**.
+2. **Production Quality Prediction:** Predicts whether a production batch is likely to Pass or Fail using **Logistic Regression**.
+3. **Similar Batch Identification:** Finds historically similar production batches using **K-Nearest Neighbors (KNN)**.
+4. **Historical Data Storage:** Stores and retrieves production records and prediction history using **MySQL.**
+5. **Interactive Dashboard:** Provides a user-friendly interface through **Streamlit**.
 
 ---
 
