@@ -16,11 +16,11 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 
 ## **🤖 Machine Learning Models**
 
-| Model | Purpose |
-|:---:|---|
-| 1. Linear Regression | Predicts inspection duration |
-| 2. Logistic Regression | Predicts production quality (Pass/Fail) |
-| 3. K-Nearest Neighbors (KNN) | Identifies similar historical production batches |
+| Sr.No | Model | Purpose |
+|:---:|---|---|
+| 1. | Linear Regression | Predicts inspection duration |
+| 2. | Logistic Regression | Predicts production quality (Pass/Fail) |
+| 3. | K-Nearest Neighbors (KNN) | Identifies similar historical production batches |
 
 ---
 
