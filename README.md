@@ -36,8 +36,10 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 - **Development Environment:** VS Code, Jupyter Notebook
 
 ---
+## **🔗 Streamlit Link**
+https://factory-quality-intelligence-system.streamlit.app
 
-## ⚙️ Installation & Setup
+## **⚙️ Installation & Setup**
 
 ### 1. Clone the Repository
 
