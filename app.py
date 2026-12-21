@@ -6,6 +6,8 @@ import joblib
 from database import save_prediction, get_prediction_history, get_production_records
 from sklearn.neighbors import NearestNeighbors
 
+from s3_model_loader import load_model_from_s3
+
 # Streamlit Configuration
 st.set_page_config(
     page_title="Factory Quality Intelligence",
@@ -13,17 +15,17 @@ st.set_page_config(
     layout="wide"
 )
 
-# Load Trained Models
-duration_model = joblib.load(
-    "models/linear_regression_pipeline.joblib"
+# Load Trained Models from Amazon S3
+duration_model = load_model_from_s3(
+    "linear_regression_pipeline.joblib"
 )
 
-logistic_model = joblib.load(
-    "models/logistic_regression_pipeline.joblib"
+logistic_model = load_model_from_s3(
+    "logistic_regression_pipeline.joblib"
 )
 
-knn_artifacts = joblib.load(
-    "models/knn_similarity_model.joblib"
+knn_artifacts = load_model_from_s3(
+    "knn_similarity_model.joblib"
 )
 
 # Extract fitted KNN preprocessor
