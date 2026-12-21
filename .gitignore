@@ -10,6 +10,8 @@ __pycache__/
 
 .streamlit/secrets.toml
 
+factory_quality_tidb_import.sql
+
 notes.md
 PROJECT EXPLANATION.docx
 project_architecture.md
