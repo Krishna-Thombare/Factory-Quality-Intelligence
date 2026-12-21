@@ -37,7 +37,12 @@ The Factory Quality Intelligence System uses Machine Learning Algorithms to help
 
 ---
 
-## ⚙️ Installation & Setup
+## **🔗 Streamlit Link**
+https://factory-quality-intelligence-system.streamlit.app
+
+---
+
+## **⚙️ Installation & Setup**
 
 ### 1. Clone the Repository
 
