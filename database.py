@@ -2,37 +2,54 @@ import mysql.connector
 from dotenv import load_dotenv
 import os
 import pandas as pd
+import streamlit as st
+from pathlib import Path
 
 load_dotenv()
 
-# Establish Connection with MySQL
+# Get configuration from .env or Streamlit secrets
+def get_config(key):
+    value = os.getenv(key)
+
+    if value is not None:
+        return value
+
+    try:
+        return st.secrets[key]
+    except Exception as e:
+        raise RuntimeError(f"Missing configuration: {key}") from e
+
+# Establish secure TiDB connection
 def get_connection():
+    ca_path = Path(__file__).parent / "certs" / "tidb-ca.pem"
+
     connection = mysql.connector.connect(
-        host=os.getenv("HOSTNAME"),
-        user=os.getenv("USERNAME"),
-        password=os.getenv("MYSQL_PASSWORD"),
-        database=os.getenv("DATABASE_NAME")
+        host=get_config("HOSTNAME"),
+        port=int(get_config("PORT")),
+        user=get_config("USERNAME"),
+        password=get_config("MYSQL_PASSWORD"),
+        database=get_config("DATABASE_NAME"),
+        ssl_ca=str(ca_path),
+        ssl_verify_cert=True,
+        ssl_verify_identity=True
     )
 
     return connection
 
-# Get prediction records
+# Get production records
 def get_production_records():
     connection = get_connection()
 
     try:
         query = "SELECT * FROM production_records"
-
         df = pd.read_sql(query, connection)
-
         return df
 
     finally:
         connection.close()
 
-# Save Predictions
+# Save predictions
 def save_prediction(prediction_type, input_data, predicted_value):
-
     connection = get_connection()
     cursor = connection.cursor()
 
@@ -76,10 +93,8 @@ def save_prediction(prediction_type, input_data, predicted_value):
         cursor.close()
         connection.close()
 
-
-# Get Prediction History
+# Get prediction history
 def get_prediction_history():
-
     connection = get_connection()
 
     try:
@@ -90,7 +105,6 @@ def get_prediction_history():
         """
 
         df = pd.read_sql(query, connection)
-
         return df
 
     finally:
